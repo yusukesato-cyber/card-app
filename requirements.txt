@@ -1,0 +1,5 @@
+streamlit
+pandas
+pytesseract
+Pillow
+st-gsheets-connection
